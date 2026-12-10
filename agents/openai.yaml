@@ -1,0 +1,4 @@
+interface:
+  display_name: "B站 Toy 项目优化"
+  short_description: "为 B站 Toy 编写可验证的适配与优化提示词，覆盖加载、存档及手机体验"
+  default_prompt: "用 $bilibili-toy-optimizer 检查当前 Toy 项目，并按真实基线写一份可交给执行 Agent 的优化 prompt。"
